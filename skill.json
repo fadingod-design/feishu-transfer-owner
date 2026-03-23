@@ -1,0 +1,16 @@
+{
+  "schema": "openclaw.skill.v1",
+  "name": "feishu-transfer-owner",
+  "version": "1.0.0",
+  "description": "飞书文档所有权转移工具。自动将文档管理权转移给指定用户。",
+  "author": "AutoClaw",
+  "main": "transfer_owner.py",
+  "triggers": ["转移管理权", "文档所有者", "转移权限", "管理权转移"],
+  "permissions": ["docs:permission.member:transfer"],
+  "env_vars": [
+    "FEISHU_APP_ID",
+    "FEISHU_APP_SECRET",
+    "FEISHU_DEFAULT_USER_OPENID"
+  ],
+  "usage": "python transfer_owner.py <doc_token> [user_openid]"
+}
